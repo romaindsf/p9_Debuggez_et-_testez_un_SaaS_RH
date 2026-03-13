@@ -273,8 +273,8 @@ export const handleShowTickets = (e, bills, index, document) => {
 
   bills.forEach(bill => {
     const openBill = document.querySelector(`#open-bill${bill.id}`)
-    if (openBill) openBill.addEventListener('click', (e) =>
-      handleEditTicket(e, bill, bills, document))
+    if (openBill) openBill.onclick = (e) =>
+      handleEditTicket(e, bill, bills, document)
   })
 
   return bills
